@@ -126,7 +126,7 @@ Now let's verify everything works and connect your domain.
 
 1. **Go to**: https://railway.app
 2. **New Project** → **Deploy from GitHub repo**
-3. **Select**: `kidussyohanness/kerbe-ai`
+3. **Select**: `kidusyohanness/kerbe-ai`
 4. **Set Root Directory**: `analytics-platform-backend`
 5. **Add Environment Variables**:
    ```

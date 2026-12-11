@@ -45,7 +45,7 @@ gh auth status
 
 Should show:
 ```
-✓ Logged in to github.com as kidussyohanness
+✓ Logged in to github.com as kidusyohanness
 ```
 
 **Step 4: Cursor Will Auto-Detect**
@@ -122,14 +122,14 @@ ssh -T git@github.com
 
 Should show:
 ```
-Hi kidussyohanness! You've successfully authenticated...
+Hi kidusyohanness! You've successfully authenticated...
 ```
 
 **Step 4: Update Remote URL**
 
 ```bash
 cd /Users/kidusyohanness/Documents/GitHub/kerbe-ai
-git remote set-url origin git@github.com:kidussyohanness/kerbe-ai.git
+git remote set-url origin git@github.com:kidusyohanness/kerbe-ai.git
 ```
 
 ---
@@ -150,7 +150,7 @@ git remote set-url origin https://github.com/Kerbe-AI/kerbe-ai.git
 
 ### Option B: Transfer Repository Later
 
-1. Go to repository settings: https://github.com/kidussyohanness/kerbe-ai/settings
+1. Go to repository settings: https://github.com/kidusyohanness/kerbe-ai/settings
 2. Scroll to **"Transfer ownership"**
 3. Transfer to: **Kerbe AI** organization
 4. Confirm transfer
@@ -225,7 +225,7 @@ gh repo view
 
 ---
 
-**Your GitHub username**: `kidussyohanness`  
+**Your GitHub username**: `kidusyohanness`  
 **Your organization**: `Kerbe AI`  
 **Repository**: `kerbe-ai`
 

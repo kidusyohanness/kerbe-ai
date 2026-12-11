@@ -62,7 +62,7 @@ But **NOT** showing `analytics-platform-frontend`!
 
 **Check if the directory is actually in GitHub:**
 
-1. Go to: https://github.com/kidussyohanness/kerbe-ai
+1. Go to: https://github.com/kidusyohanness/kerbe-ai
 2. Check if you see `analytics-platform-frontend` folder
 3. If not, the push might have had an issue
 

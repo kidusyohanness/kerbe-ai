@@ -54,7 +54,7 @@ gh auth status
 
 Should show:
 ```
-✓ Logged in to github.com as kidussyohanness
+✓ Logged in to github.com as kidusyohanness
 ```
 
 ### Step 5: Push to GitHub
@@ -106,7 +106,7 @@ git push -u origin main
 ```
 
 When prompted:
-- **Username**: `kidussyohanness`
+- **Username**: `kidusyohanness`
 - **Password**: Paste your token (not your GitHub password)
 
 **3. Store Credentials (Optional):**
@@ -120,7 +120,7 @@ git config --global credential.helper osxkeychain
 ## ✅ After Pushing
 
 **Verify on GitHub:**
-1. Visit: https://github.com/kidussyohanness/kerbe-ai
+1. Visit: https://github.com/kidusyohanness/kerbe-ai
 2. Should see all your files
 3. Should see commit: "Ready for production deployment - kerbe.ai"
 

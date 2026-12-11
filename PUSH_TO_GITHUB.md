@@ -3,7 +3,7 @@
 ## ✅ Repository Configured
 
 Your repository is ready to push:
-- **Remote**: `https://github.com/kidussyohanness/kerbe-ai.git`
+- **Remote**: `https://github.com/kidusyohanness/kerbe-ai.git`
 - **Branch**: `main`
 - **Files**: 198 files committed and ready
 
@@ -54,7 +54,7 @@ git push -u origin main
 ```
 
 When prompted:
-- **Username**: `kidussyohanness`
+- **Username**: `kidusyohanness`
 - **Password**: Paste your token (not your GitHub password)
 
 ---
@@ -81,7 +81,7 @@ cat ~/.ssh/id_ed25519.pub
 **3. Update Remote:**
 ```bash
 cd /Users/kidusyohanness/Documents/GitHub/kerbe-ai
-git remote set-url origin git@github.com:kidussyohanness/kerbe-ai.git
+git remote set-url origin git@github.com:kidusyohanness/kerbe-ai.git
 git push -u origin main
 ```
 
@@ -103,20 +103,20 @@ git push -u origin main
 
 **Option B: Transfer later**
 - Push to personal account first
-- Then transfer: https://github.com/kidussyohanness/kerbe-ai/settings → Transfer ownership
+- Then transfer: https://github.com/kidusyohanness/kerbe-ai/settings → Transfer ownership
 
 ---
 
 ## ✅ After Pushing
 
 **Verify on GitHub:**
-1. Visit: https://github.com/kidussyohanness/kerbe-ai
+1. Visit: https://github.com/kidusyohanness/kerbe-ai
 2. Should see all your files
 3. Should see commit: "Ready for production deployment - kerbe.ai"
 
 **Then deploy to Vercel:**
 1. Go to Vercel → Import repository
-2. Select: `kidussyohanness/kerbe-ai`
+2. Select: `kidusyohanness/kerbe-ai`
 3. Set Root Directory: `analytics-platform-frontend`
 4. Deploy!
 
@@ -151,12 +151,12 @@ git remote -v
 git push -u origin main
 
 # Verify on GitHub
-# Visit: https://github.com/kidussyohanness/kerbe-ai
+# Visit: https://github.com/kidusyohanness/kerbe-ai
 ```
 
 ---
 
-**Your GitHub**: `kidussyohanness`  
+**Your GitHub**: `kidusyohanness`  
 **Organization**: `Kerbe AI`  
 **Repository**: `kerbe-ai`
 

@@ -2,7 +2,7 @@
 
 ## 🎉 Your Code is Now on GitHub!
 
-**Repository**: https://github.com/kidussyohanness/kerbe-ai
+**Repository**: https://github.com/kidusyohanness/kerbe-ai
 
 **Status**: ✅ **Pushed Successfully**
 
@@ -25,7 +25,7 @@
 
 ### 1. Verify on GitHub
 
-Visit: https://github.com/kidussyohanness/kerbe-ai
+Visit: https://github.com/kidusyohanness/kerbe-ai
 
 You should see:
 - ✅ All your files
@@ -38,7 +38,7 @@ You should see:
 
 1. Go to: https://vercel.com/dashboard
 2. Click **"Add New..."** → **"Project"**
-3. Import repository: `kidussyohanness/kerbe-ai`
+3. Import repository: `kidusyohanness/kerbe-ai`
 4. Set **Root Directory**: `analytics-platform-frontend`
 5. Add environment variables (see VERCEL_DEPLOYMENT_GUIDE.md)
 6. Deploy!
@@ -48,7 +48,7 @@ You should see:
 **To add workflow files later:**
 
 **Option A: Via GitHub Web Interface**
-1. Go to: https://github.com/kidussyohanness/kerbe-ai
+1. Go to: https://github.com/kidusyohanness/kerbe-ai
 2. Click **"Add file"** → **"Create new file"**
 3. Path: `.github/workflows/backend-ci.yml`
 4. Paste workflow content
@@ -87,7 +87,7 @@ git push origin main
 
 **If you want to move repository to Kerbe AI organization:**
 
-1. Go to: https://github.com/kidussyohanness/kerbe-ai/settings
+1. Go to: https://github.com/kidusyohanness/kerbe-ai/settings
 2. Scroll to **"Transfer ownership"**
 3. Transfer to: **Kerbe AI** organization
 4. Confirm transfer
@@ -115,5 +115,5 @@ git push origin main
 
 ---
 
-**Repository URL**: https://github.com/kidussyohanness/kerbe-ai
+**Repository URL**: https://github.com/kidusyohanness/kerbe-ai
 
